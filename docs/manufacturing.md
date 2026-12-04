@@ -8,8 +8,8 @@ The enclosure is designed for **high-volume injection molding** combined with mi
 | :--- | :--- | :--- | :---: | :--- |
 | **Shell_Top** (Upper Housing) | **ABS/PC + 15% Mineral/Speckle Masterbatch** (Injection Molded) | Matte fine EDM texture (**VDI 27**) + debossed 4-petal top logo (`0.6 mm` relief) | `2.4 mm` | 1-cavity or 2-cavity mold with **2 side-actions (sliders)** for left/right encoder bores (`Ø24 mm`). Draft angle `≥ 1.5°`. |
 | **Shell_Bottom** (Lower U-Cradle) | **Textured Tangerine ABS/PC** (RAL 2004 / Pantone 1655C, Injection Molded) | Matte soft-touch or **VDI 30** fine bead-blast | `2.5 mm` | Molded as a 2-piece split (main U-body + snap/ultrasonic lower deck cover) so the **Qi2 coil + FPC channel** can be dropped in cleanly. |
-| **Display_Bezel** | **PC + 10% Glass Fiber** (Black, Injection Molded) | Satin matte black + optical bonding recess | `1.8 mm` | Front glass (`1.1 mm` aluminosilicate) bonded with OCA/liquid silicone adhesive. |
-| **Backplate_Panel** | **ABS/PC** (Charcoal Black, Injection Molded) | Matte **VDI 24**, 11 vertical grille slots molded straight-pull | `2.2 mm` | Straight-pull mold; acoustic mesh heat-staked onto inner face. |
+| **Display_Bezel** | **PC + 10% Glass Fiber** (Black, Injection Molded) | Satin matte black slim `2.2 mm` bezel (`92 × 87.5 mm` outer) + optical bonding recess | `1.8 mm` | Front glass (`1.1 mm` aluminosilicate) bonded with OCA/liquid silicone adhesive. |
+| **Backplate_Panel** | **ABS/PC** (Charcoal Black, Injection Molded) | Matte **VDI 24** (`92 × 87.5 mm`), 11 vertical grille slots molded straight-pull | `2.2 mm` | Straight-pull mold; acoustic mesh heat-staked onto inner face. |
 | **Side_Collars & Base_Foot_Ring** | **6063-T5 Aluminum** (CNC turned or progressive stamped + CNC skim) | Clear anodized satin silver | `1.5 mm` | Base ring has an inset **1.5 mm Shore 60A silicone non-slip ring** hiding the 4× M2.5 Torx assembly screws. |
 | **Knobs (2× Side, 2× Rear)** | **ABS core + TPE soft-touch overmold** (or anodized Al cap) | Matte black tactile grip | `2.0 mm` | Press-fit D-shaft (`6 mm`) onto rotary encoders. |
 

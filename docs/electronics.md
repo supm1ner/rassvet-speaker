@@ -23,17 +23,17 @@ flowchart LR
 
 ## 2. PCB Partitioning
 
-Because the lower half of the industrial design is an open U-cradle (`12 mm` side legs, `11 mm` base deck), the electronics are partitioned across **four interconnected PCBs**:
+Because the lower half of the industrial design is an open U-cradle (`8 mm` side legs, `9 mm` base deck), the electronics are partitioned across **four interconnected PCBs**:
 
 | Board ID | Name | Dimensions | Layers / Finish | Key Components | Interconnect |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **PCB-1** | Main Compute & Audio | `80 × 56 mm` | 6-layer FR4, ENIG | RK3566, LPDDR4X, eMMC, RK809-5 PMIC, TAS5825M, Wi-Fi/BT | Board-to-board & FPC |
 | **PCB-2** | Rear I/O & Controls | `76 × 48 mm` | 4-layer FR4, ENIG | USB-C receptacle, TPS65987D PD, 2× rear encoders, ESD | 24-pin 0.5 mm FPC to PCB-1 |
 | **PCB-3L / 3R** | Side Encoder Boards | `22 × 22 mm` | 2-layer FR4, HASL | Left/Right EC11/magnetic rotary encoders + push switch | 6-pin JST-SH / FPC to PCB-1 |
-| **PCB-4** | Base Qi2 TX Dock | `Ø 50 mm` | 4-layer FR4, 2 oz Cu | P9242-R Qi2 controller, resonant caps, NTC, MPP coil | Shielded 10-pin FPC routed through right orange leg |
+| **PCB-4** | Base MagSafe/Qi2 TX Dock | `Ø 50 mm` | 4-layer FR4, 2 oz Cu | P9242-R Qi2 controller, resonant caps, NTC, MPP magnetic coil | Shielded 10-pin FPC routed through `3.4 × 4.4 mm` channel in right orange leg |
 
 > [!TIP]
-> Routing the Qi2 power + I²C telemetry FPC through the `12 × 82 mm` right-hand orange leg avoids visible external wires and keeps the charging dock completely flush inside the lower bay.
+> Routing the MagSafe/Qi2 power + I²C telemetry FPC through the internal `3.4 × 4.4 mm` channel inside the `8 × 82 mm` right-hand orange leg avoids visible external wires and keeps the charging dock flush inside the lower bay.
 
 ---
 
